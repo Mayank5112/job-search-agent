@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "created": "2026-12-20",
+  "last_run": null,
+  "pending": [
+    "First scheduled run due 2026-12-21 ~08:03 IST",
+    "User to review first batch and give feedback on fit/notes tone"
+  ],
+  "owner": {
+    "name": "Mayank Rao",
+    "github": "Mayank5112",
+    "location": "Gurgaon, India",
+    "timezone": "Asia/Kolkata",
+    "contact": "Kept private. Ask user if needed."
+  },
+  "criteria": {
+    "roles": [
+      "Backend SDE-1",
+      "Backend SDE-2 (if fits ~1.5 yrs exp)"
+    ],
+    "stack_preferred": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "MySQL",
+      "Redis"
+    ],
+    "locations": [
+      "Bangalore (top priority)",
+      "remote",
+      "anywhere in India"
+    ],
+    "pay_lpa": {
+      "min": 15,
+      "max": 22,
+      "unknown_pay": "keep, mark Unknown"
+    },
+    "company_stage": "very early-stage startups (seed to Series A) preferred",
+    "notice_period": "1 month",
+    "sources": [
+      "Wellfound",
+      "YC jobs",
+      "company career pages",
+      "VC portfolio job boards",
+      "Hirist",
+      "Cutshort",
+      "Instahyre"
+    ]
+  },
+  "referral_plan": {
+    "contacts_per_company": 5,
+    "mix": {
+      "HR_or_recruiter": 2,
+      "engineers": 3
+    },
+    "flow": "Day N morning: jobs + contacts + drafted notes logged. User sends LinkedIn notes same day. Day N+1: apply to those roles (user approves/submits)."
+  },
+  "sheet": {
+    "id": "1upQIWJ62WJ2KfCuns8z1XI0LxQFhpjRL0p6dcjWwnGk",
+    "url": "https://docs.google.com/spreadsheets/d/1upQIWJ62WJ2KfCuns8z1XI0LxQFhpjRL0p6dcjWwnGk/edit",
+    "tabs": {
+      "Jobs": [
+        "Date Found",
+        "Company",
+        "Role",
+        "Level",
+        "Location",
+        "Stage / Size",
+        "Pay (LPA)",
+        "Fit Score (1-10)",
+        "Job Link",
+        "Why it fits",
+        "Status",
+        "Apply On"
+      ],
+      "Contacts": [
+        "Company",
+        "Role Applying For",
+        "Person",
+        "Title",
+        "Type (HR/Engineer)",
+        "Profile Link",
+        "Personalized Note",
+        "Sent? (Y/N)",
+        "Reply"
+      ]
+    },
+    "status_values": [
+      "New",
+      "Ready to apply",
+      "Applied",
+      "Interview",
+      "Rejected",
+      "Skipped"
+    ]
+  },
+  "scheduler": {
+    "task_id": "daily-job-referral-search",
+    "cron_local": "3 8 * * *",
+    "runs_on": "Claude desktop app, laptop must be on/awake",
+    "prompt_file_on_laptop": "C:/Users/MAYANK/.claude/scheduled-tasks/daily-job-referral-search/SKILL.md"
+  },
+  "profile": {
+    "headline": "Backend engineer (Java/Spring Boot), ~1.5 yrs, fintech-style billing/payments systems",
+    "experience": [
+      {
+        "company": "Zypp Electric",
+        "title": "Software Development Engineer",
+        "from": "2025-06",
+        "to": "present"
+      },
+      {
+        "company": "IBM",
+        "title": "Application Developer Intern",
+        "from": "2024-01",
+        "to": "2024-06"
+      }
+    ],
+    "education": "B.Tech CSE, Siksha 'O' Anusandhan University, CGPA 8.5/10, 2020-2024, GATE qualified 2025",
+    "skills": {
+      "languages": [
+        "Java",
+        "SQL"
+      ],
+      "backend": [
+        "Spring Boot",
+        "Spring Framework",
+        "Hibernate",
+        "JPA",
+        "REST APIs",
+        "Microservices"
+      ],
+      "data_messaging": [
+        "MySQL",
+        "Redis",
+        "Apache Kafka"
+      ],
+      "engineering": [
+        "Scheduled batch processing",
+        "Distributed locking (ShedLock, Redis)",
+        "Feature flags",
+        "JUnit 5",
+        "Mockito",
+        "AI-assisted development (Claude)"
+      ],
+      "tools": [
+        "Git",
+        "Bitbucket",
+        "IntelliJ IDEA",
+        "JIRA",
+        "MySQL Workbench",
+        "Claude"
+      ]
+    },
+    "resume_facts": [
+      "Zypp: extended scheduler-driven daily billing system (Spring Boot, MySQL, ShedLock) charging 21-27K users/day; added advance (prepaid) billing as config-driven schedules per city and vehicle type without touching existing jobs.",
+      "Zypp: debt-settlement service allocating security deposit across outstanding debts at ride end; partial settlement with status lifecycle, transactional wallet reversals, safe re-runs, feature-flagged rollout across wallet and ride services.",
+      "Zypp: rule-based vehicle retirement engine scoring vehicles on 3-month contribution margin, maintenance cost, age across 8 categories with DB-configured thresholds; publishes decisions to Kafka; moves flagged vehicles to pre-decommission with audit record.",
+      "Zypp: monthly wallet recharge offer with DB-driven eligibility; 62% of 8,471 offers converted to recharges within two months.",
+      "Zypp: batched end-of-day incentive computation per employee vs city/hub targets; idempotent re-runs; batched queries.",
+      "Zypp: cut payout-count query from full scan of ~13.3M rows to index lookup (~2K rows) via indexed integer date key; fixed slow KYC lookup caused by too-short Redis TTL.",
+      "Zypp: rewrote mechanic-assignment scheduled job from 76s to 18s (~4x) via one batched query, in-memory grouping by hub/type, single-pass capacity fill; released as versioned job.",
+      "Zypp: hardened payouts: private storage bucket for payout files, guard against double payout per date, scheduled alert for rides stuck in pending hand-off.",
+      "IBM: kept regional SAP data pipelines >95% uptime via SAP PI error handling and monitoring; largest client pipeline downtime <30 min.",
+      "IBM: diagnosed 10+ integration failures, cleaned stuck IDocs, cut pipeline latency by >90%."
+    ]
+  },
+  "hard_rules": [
+    "Never send messages or applications on user's behalf",
+    "Never enter passwords / solve CAPTCHAs / create accounts without explicit yes",
+    "Never invent facts or contacts",
+    "Verify every posting by opening it before logging",
+    "Repo stays private"
+  ]
+}
